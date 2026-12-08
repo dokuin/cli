@@ -596,9 +596,9 @@ is-unicode-supported@^2.0.0, is-unicode-supported@^2.1.0:
   integrity sha512-mE00Gnza5EEB3Ds0HfMyllZzbBrmLOX3vfWoj9A9PEnTfratQ/BcaJOuMhnkhjXvb2+FkY3VuHqtAGpTPmglFQ==
 
 json2md@^2.0.0:
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/json2md/-/json2md-2.0.4.tgz#59d49a3531a5f0df8e64cdc582cd71d8e67a2ba6"
-  integrity sha512-z5q2X8hq4s2uP9hZUYXqq5EfIF9Zn9Wi0NzopMs88FZZTQQLyJqlHeGbzlCANLW8agQG6V7iGoqaDXMWMXOBFg==
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/json2md/-/json2md-2.1.0.tgz#ddf467df8522303a9bbee92eb8e7057d6115ca04"
+  integrity sha512-U7IhIeUvY6j1G6dnWRbaHBpKaLiN4SeBXfvutZP7svFufOKYaZ6WPncVHcAItGeTyzSCaXbVEkTfVi4efhUB2w==
   dependencies:
     indento "^1.1.13"
 
