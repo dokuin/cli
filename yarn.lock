@@ -453,9 +453,9 @@ fast-wrap-ansi@^0.2.0:
     fast-string-width "^3.0.2"
 
 figlet@^1.5.2:
-  version "1.13.1"
-  resolved "https://registry.yarnpkg.com/figlet/-/figlet-1.13.1.tgz#6bd1454dda15abe6ba1b26d4966b6e744656ca2a"
-  integrity sha512-phF8skzn6b5jMUtb9Tj1gtEyxUpyaVn5sN09NQbz1wmwDczKLPYplaMwzFk5RIhs18zHHWwob6VqAh4Q5OXKQg==
+  version "1.13.2"
+  resolved "https://registry.yarnpkg.com/figlet/-/figlet-1.13.2.tgz#bba90ab7b5b5a458ae46fe2c5a386d5913b8e7f1"
+  integrity sha512-8ZIa2T1vkK5eyt7CfJbJmoixdhiQ0XoYplCoR0sU/vINkNdCzxTVKH7nYECzMeP9hHF7D4Qb/BFcPMbwcdx1/g==
   dependencies:
     commander "^14.0.0"
 
